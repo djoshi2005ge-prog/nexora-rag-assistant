@@ -1,0 +1,27 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# API keys and secrets
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# VS Code settings
+.vscode/
+
+# Log files
+*.log
+
+# ChromaDB local vector database
+chroma_db/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db

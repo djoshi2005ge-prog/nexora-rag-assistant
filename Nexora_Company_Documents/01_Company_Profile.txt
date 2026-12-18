@@ -1,0 +1,21 @@
+NEXORA TECHNOLOGIES PVT. LTD.
+Fictional Company Profile
+Version: 1.0 | Effective date: 1 April 2026
+
+ABOUT THE COMPANY
+Nexora Technologies Pvt. Ltd. is a fictional Indian software and IT services company headquartered in Gurugram, Haryana. The company develops business software, provides technology consulting, and supports enterprise clients.
+
+OFFICE LOCATIONS
+The registered and primary office is in Gurugram. The company also has a small client-support office in Bengaluru.
+
+DEPARTMENTS
+The company has Engineering, Product, Design, Sales, Marketing, Finance, Human Resources (HR), and IT Operations departments.
+
+WORKFORCE
+For this fictional exercise, Nexora has approximately 120 employees. Employees are assigned a unique employee ID in the format NX followed by four digits (for example, NX1042).
+
+WORKING MODEL
+The standard working model is hybrid. Employees are expected to work from the office at least three days each week unless their manager or HR approves an exception.
+
+DOCUMENT CONTROL
+This profile is an internal reference document created solely for the Nexora RAG learning project. All people, policies, figures, and company details are fictional.
