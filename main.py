@@ -99,16 +99,39 @@ vector_store.add_documents(
 print("Total Collection:",vector_store._collection.count())
 
 
-query = "What is Nexora's hybrid working policy?"
 
-results = vector_store.similarity_search_with_score(
-    query,
+from langchain_core.prompts import ChatPromptTemplate
+
+prompt = ChatPromptTemplate.from_template("""
+You are Nexora's HR Assistant.
+Answer the user's question using only the context provided below.
+if the answer is not available in the context provided , say:
+'I Could not find the relevant information.'
+Context:
+{context}
+
+Question:
+{question}
+""")
+
+generation_chain = prompt|chat_model
+
+question = input("Ask Nexora Assistant: ")
+
+retrieved_docs = vector_store.similarity_search(
+    question,
     k=3
 )
 
-for doc, score in results:
-    print(f'Distance: {score}')
-    print(f'Source: {doc.metadata.get("source")}')
-    print(f'Content: {doc.page_content}')
-    print('-'*50)
+context = '\n\n'.join(
+    doc.page_content for doc in retrieved_docs
+)
 
+response = generation_chain.invoke(
+    {
+        'context': context,
+        'question': question
+    }
+)
+
+print(response.text)
