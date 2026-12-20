@@ -1,3 +1,5 @@
 langchain-community
 pypdf
 python-dotenv
+langchain-google-genai
+langchain-chroma
